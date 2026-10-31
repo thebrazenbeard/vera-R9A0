@@ -5,6 +5,8 @@ import argparse, base64, datetime as dt, errno, gzip, hashlib, io, json, math, o
 from pathlib import Path, PurePosixPath
 from typing import Any, BinaryIO, Sequence
 
+import utils.transport
+import utils.session
 COMMANDS=("inspect","create-or-verify-active","verify-active-readback","create-or-verify-archive-generation","verify-archive-readback")
 ARCHIVE_SCHEMA="R9B0_LOSSLESS_ARCHIVE_MEMBER_MANIFEST_V1"
 MEMORY_EPOCH_OPERATION_DOMAIN="R9B0_MEMORY_EPOCH_OPERATION_V1"
